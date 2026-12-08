@@ -1,5 +1,5 @@
 {% set name = "ilpy" %}
-{% set version = "0.6.1" %}
+{% set version = "0.7.0" %}
 {% set python_min = "3.9" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: aabdbaad8e874086ccfbf15d34267651c38f99c6de5ac44f64c02351f89ff673
+  sha256: e463bc08dbc485994c27ee54b96e1b6a9ef1ee630556e30d80d1e51192523e0c
 
 build:
   noarch: python
